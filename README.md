@@ -1,4 +1,4 @@
-# Ledger
+# Memory-Decision-Graph
 
 A local **decision-memory graph** for your AI chats. Ledger turns chat exports into conversations and messages in [FalkorDB](https://www.falkordb.com/), then uses an LLM to extract entities, claims, and decisions—with provenance back to the source message.
 
